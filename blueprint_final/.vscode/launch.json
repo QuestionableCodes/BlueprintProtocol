@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Run Blueprint Protocol",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/game.py",
+            "console": "integratedTerminal",
+            "env": {"PYGAME_HIDE_SUPPORT_PROMPT": "1"}
+        }
+    ]
+}
